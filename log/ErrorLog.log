@@ -1,0 +1,19 @@
+14-Dec-2026 21:04:54 INFO - You can successfully borrow the book: The Book Thief
+14-Dec-2026 21:04:54 ERROR - Sorry! The book is currently unavailable!
+com.infy.exception.InfyAcademyException: Sorry! The book is currently unavailable!
+	at service.BookIssue.bookDetails(BookIssue.java:34) [bin/:?]
+	at userinterface.Tester.main(Tester.java:13) [bin/:?]
+14-Dec-2026 21:05:07 ERROR - This book is invalid!
+com.infy.exception.InfyAcademyException: This book is invalid!
+	at service.BookIssue.bookDetails(BookIssue.java:26) [bin/:?]
+	at REPL.$JShell$3.do_it$($JShell$3.java:5) [?:?]
+	at jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[?:?]
+	at java.lang.reflect.Method.invoke(Method.java:565) ~[?:?]
+	at jdk.jshell.execution.DirectExecutionControl.invoke(DirectExecutionControl.java:230) [jdk.jshell:?]
+	at jdk.jshell.execution.RemoteExecutionControl.invoke(RemoteExecutionControl.java:121) [jdk.jshell:?]
+	at jdk.jshell.execution.DirectExecutionControl.invoke(DirectExecutionControl.java:128) [jdk.jshell:?]
+	at jdk.jshell.execution.ExecutionControlForwarder.processCommand(ExecutionControlForwarder.java:148) [jdk.jshell:?]
+	at jdk.jshell.execution.ExecutionControlForwarder.commandLoop(ExecutionControlForwarder.java:266) [jdk.jshell:?]
+	at jdk.jshell.execution.Util.forwardExecutionControl(Util.java:80) [jdk.jshell:?]
+	at jdk.jshell.execution.Util.forwardExecutionControlAndIO(Util.java:151) [jdk.jshell:?]
+	at jdk.jshell.execution.RemoteExecutionControl.main(RemoteExecutionControl.java:74) [jdk.jshell:?]
